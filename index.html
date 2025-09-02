@@ -1,0 +1,147 @@
+<html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Primeiro HTML M4</title>
+  <link rel="stylesheet" href="m4.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  footer {
+      color: rgb(171, 103, 235);
+  }
+</style>
+<body>
+  <!-- Cabeçalho -->
+  <header> 
+    <h1>Bem-vindos ao Exemplo de Tags HTML</h1>
+    <nav>
+      <ul>
+        <li><a href="#textos">Textos</a></li>
+        <li><a href="#listas">Listas</a></li>
+        <li><a href="#imagens">Imagens</a></li>
+        <li><a href="#tabelas">Tabelas</a></li>
+        <li><a href="#formulario">Formulários</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Seção Textos -->
+    <section id="textos">
+      <h2>1. Textos e Estrutura</h2>
+      <p>
+        Este é um parágrafo simples com uma
+        <strong>palavra em negrito</strong> e outra em <em>itálico</em>.
+        Também podemos usar <b>negrito visual</b> e <i>itálico visual</i>.
+      </p>
+      <h3>Quebra de linha e linha horizontal</h3>
+      <p>Texto antes do <br>quebra de linha.</p>
+      <hr>
+      <p>Linha horizontal separando conteúdo.</p>
+      <h3>Exemplo de código</h3>
+      <code>&lt;div&gt;Uma div de Exemplo&lt;/div&gt;</code>
+    </section>
+
+    <section id="listas">
+      <h2>2- Listas</h2>
+      <h3>Lista não ordenada:</h3>
+      <ul>
+        <li>Iron Man</li>
+        <li>John Dolittle</li>
+        <li>Jason Statham</li>
+        <li>Deckard Shaw</li>
+        <li>Jon Bon Jovi</li>
+        <li>Bon Jovi</li>
+        <li>Livin on a prayer</li>
+        <li>Bed Of Roses</li>
+      </ul>
+
+      <h3>Lista ordenada de filmes:</h3>
+      <ol>
+        <li>Dolittle</li>
+        <li>The Meg</li>
+        <li>The Transporter</li>
+        <li>Avengers</li>
+        <li>The Expendables</li>
+      </ol>
+    </section>
+
+    <section id="imagens">
+      <h2>3. Imagens e Links</h2>
+      <p>Um link para <a href="https://www.bonjovi.com//" target="_blank">Bon Jovi</a></p>
+
+      <a href="http://bonjovi.com"><img src="https://imusic.b-cdn.net/images/item/original/227/4262428980227.jpg?bon-jovi-2023-the-music-roots-of-lp&class=scaled&v=1689254090"></a>
+    </section>
+
+    <section id="tabelas">
+      <h2>4. Tabelas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>Idade</th>
+            <th>Cidade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Robert</td>
+            <td>60</td>
+            <td>Malibu</td>
+          </tr>
+          <tr>
+            <td>Jon</td>
+            <td>63</td>
+            <td>New Jersey</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3 "></td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section id="formulario">
+      <h2>5- Formulários</h2>
+      <form action="enviar" method="post">
+        <label for="name">Nome: </label>
+        <input type="text" name="name" id="name">
+
+        <label for="email">E-mail: </label>
+        <input type="email" name="email" id="email">
+
+        <input type="password" name="password" id="password" placeholder="Senha">
+
+        <label for="msg">Mensagem:</label>
+        <textarea name="msg" id="msg"></textarea>
+
+        <label for="city">Cidade: </label>
+        <select name="city" id="city">
+          <option value="" disabled="" selected="">Selecione uma cidade</option>
+          <option value="sj">São José</option>
+          <option value="nj">New Jersey</option>
+          <option value="ca">Malibu</option>
+          <option value="jp">New Jersey</option>
+        </select>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>6- Iframes</h2>
+      <p>Exemplo de iframe incorporando um site:</p>
+      <iframe src=https://www.bonjovi.com/frameborder="0"></iframe>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <p >©️ 2025 - Luiza</p>
+  </footer>
+
+
+</body></html>
